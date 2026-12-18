@@ -21,11 +21,11 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="154.1806011189857" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="154.1806011189857" y="0" width="146.47538280024793" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="300.6559839192337" y="0" width="122.05584570491729" height="8" fill="#4F5D95"/>
-                    <rect mask="url(#languages-bar)" x="422.71182962415094" y="0" width="28.206557573383872" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="450.91838719753486" y="0" width="9.081612802465198" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="153.39416805893515" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="153.39416805893515" y="0" width="146.72298859606525" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="300.1171566550004" y="0" width="122.78486972360304" height="8" fill="#4F5D95"/>
+                    <rect mask="url(#languages-bar)" x="422.9020263786034" y="0" width="28.06268364096348" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="450.96471001956684" y="0" width="9.035289980433099" height="8" fill="#3572A5"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -38,7 +38,7 @@
                             </div>
                             <small>
                                 <div>1.04 MB</div>
-                                <div>33.52%</div>
+                                <div>33.35%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -49,8 +49,8 @@
                                 PHP
                             </div>
                             <small>
-                                <div>819 kB</div>
-                                <div>26.53%</div>
+                                <div>828 kB</div>
+                                <div>26.69%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -62,7 +62,7 @@
                             </div>
                             <small>
                                 <div>60.9 kB</div>
-                                <div>1.97%</div>
+                                <div>1.96%</div>
                             </small>
                         </div>
                     </section>
@@ -75,8 +75,8 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>983 kB</div>
-                                <div>31.84%</div>
+                                <div>990 kB</div>
+                                <div>31.9%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -88,7 +88,7 @@
                             </div>
                             <small>
                                 <div>189 kB</div>
-                                <div>6.13%</div>
+                                <div>6.1%</div>
                             </small>
                         </div>
                     </section>
