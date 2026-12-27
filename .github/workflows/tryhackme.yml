@@ -40,7 +40,6 @@ jobs:
         if: steps.fetch.outputs.ok == 'true'
         run: |
           LEVEL=$(jq -r '.data.level // 0' thm.json)
-          RANK=$(jq -r '.data.rank | if type=="number" then "#\(.)" else (. // "—" | tostring) end' thm.json)
           ROOMS=$(jq -r '.data.completedRoomsNumber // 0' thm.json)
           BADGES=$(jq -r '.data.badgesNumber // 0' thm.json)
           STREAK=$(jq -r '.data.streak // 0' thm.json)
@@ -54,19 +53,17 @@ jobs:
             <line x1="24" y1="48" x2="536" y2="48" stroke="#16324F"/>
             <g font-size="12" fill="#8B949E">
               <text x="24"  y="76">Nível</text>
-              <text x="96" y="76">Rank</text>
-              <text x="232" y="76">Salas</text>
-              <text x="306" y="76">Badges</text>
-              <text x="392" y="76">Streak</text>
-              <text x="470" y="76">Pontos</text>
+              <text x="136" y="76">Salas</text>
+              <text x="248" y="76">Badges</text>
+              <text x="360" y="76">Streak</text>
+              <text x="472" y="76">Pontos</text>
             </g>
             <g font-size="20" font-weight="600" fill="#FFFFFF">
               <text x="24"  y="106">${LEVEL}</text>
-              <text x="96" y="106">${RANK}</text>
-              <text x="232" y="106">${ROOMS}</text>
-              <text x="306" y="106">${BADGES}</text>
-              <text x="392" y="106">${STREAK}</text>
-              <text x="470" y="106">${POINTS}</text>
+              <text x="136" y="106">${ROOMS}</text>
+              <text x="248" y="106">${BADGES}</text>
+              <text x="360" y="106">${STREAK}</text>
+              <text x="472" y="106">${POINTS}</text>
             </g>
           </svg>
           EOF

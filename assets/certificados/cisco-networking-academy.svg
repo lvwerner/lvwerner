@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="74" viewBox="0 0 350 74" role="img" aria-label="Cisco Networking Academy — Cisco · objetivo">
+<style>
+text{font-family:-apple-system,"Segoe UI",Ubuntu,Helvetica,Arial,sans-serif}
+@keyframes surgir{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.b{animation:brilho 7s 2.5s ease-in-out infinite both}@keyframes brilho{0%{transform:translateX(-120px)}25%,100%{transform:translateX(360px)}}.g{transform-origin:38px 37px;animation:girar 1.6s linear infinite}@keyframes girar{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><clipPath id="c"><rect width="350" height="100%" rx="10"/></clipPath><linearGradient id="g"><stop stop-color="#9AD0EC" stop-opacity="0"/><stop offset=".5" stop-color="#9AD0EC" stop-opacity=".22"/><stop offset="1" stop-color="#9AD0EC" stop-opacity="0"/></linearGradient></defs><rect x="1" y="1" width="348" height="72" rx="10" fill="#0D1117" stroke="#30475C" stroke-dasharray="5 4"/><circle cx="38" cy="37" r="15" fill="none" stroke="#8B949E" stroke-width="2"/><circle cx="38" cy="37" r="8" fill="none" stroke="#8B949E" stroke-width="2"/><circle cx="38" cy="37" r="2.5" fill="#8B949E"/><text x="70" y="33" fill="#FFFFFF" font-size="16" font-weight="600">Cisco Networking Academy</text><text x="70" y="54" fill="#9AD0EC" font-size="13">Cisco · objetivo</text>
+</svg>

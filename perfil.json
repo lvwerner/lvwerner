@@ -1,0 +1,145 @@
+{
+  "usuario": "lvwerner",
+  "cargo": "Java Developer @ Neomind",
+  "cargo_desde": "2025-10",
+  "foco": "DevOps · Infraestrutura em nuvem · Cyber Security",
+  "formacao": "Engenharia de Software — UNIVILLE (2024 – 2028)",
+  "stack": [
+    {
+      "area": "Back-end e dados",
+      "nivel": "uso profissional",
+      "itens": [
+        ["Java", "java/java-original"],
+        ["Spring Boot", "spring/spring-original"],
+        ["Hibernate", "hibernate/hibernate-original"],
+        ["SQL Server", "microsoftsqlserver/microsoftsqlserver-plain"],
+        ["Postman", "postman/postman-original"],
+        ["DBeaver", "dbeaver/dbeaver-original"]
+      ]
+    },
+    {
+      "area": "DevOps e infraestrutura",
+      "nivel": "certificação FIAP",
+      "itens": [
+        ["Docker", "docker/docker-original"],
+        ["CI/CD", "githubactions/githubactions-original"],
+        ["Git", "git/git-original"],
+        ["GitLab", "gitlab/gitlab-original"],
+        ["AWS EC2", "amazonwebservices/amazonwebservices-original-wordmark"],
+        ["Linux", "linux/linux-original"]
+      ]
+    },
+    {
+      "area": "Linguagens e ferramentas",
+      "nivel": "estudos e ferramentas diárias",
+      "itens": [
+        ["Python", "python/python-original"],
+        ["JavaScript", "javascript/javascript-original"],
+        ["IntelliJ", "intellij/intellij-original"],
+        ["VS Code", "vscode/vscode-original"],
+        ["Jira", "jira/jira-original"],
+        ["Claude Code", "simple:claude:D97757"]
+      ]
+    }
+  ],
+  "aprendendo": [
+    {
+      "area": "Cloud / DevOps",
+      "topicos": "Terraform · Kubernetes · AWS · automação de pipelines",
+      "itens": [
+        ["Terraform", "terraform/terraform-original"],
+        ["Kubernetes", "kubernetes/kubernetes-original"],
+        ["AWS", "amazonwebservices/amazonwebservices-original-wordmark"]
+      ]
+    },
+    {
+      "area": "AppSec",
+      "topicos": "OWASP Top 10 em APIs Java · JWT / OAuth2 · SCA",
+      "itens": [
+        ["OWASP", "simple:owasp:9AD0EC"],
+        ["JWT", "simple:jsonwebtokens:9AD0EC"]
+      ]
+    },
+    {
+      "area": "Containers",
+      "topicos": "Hardening de imagens e containers Docker",
+      "itens": [
+        ["Docker", "docker/docker-original"]
+      ]
+    },
+    {
+      "area": "Redes",
+      "topicos": "Fundamentos de redes e segurança de infraestrutura",
+      "itens": [
+        ["Cisco", "simple:cisco:9AD0EC"]
+      ]
+    }
+  ],
+  "contatos": [
+    ["LinkedIn", "linkedin"],
+    ["Email", "gmail"],
+    ["Site", "vercel"],
+    ["Repositórios", "github"]
+  ],
+  "certificados": [
+    {
+      "nome": "Cyber Security",
+      "detalhe": "FIAP · em andamento",
+      "estado": "andamento"
+    },
+    {
+      "nome": "DevOps & Agile Culture",
+      "detalhe": "FIAP · 60h · 03/10/2026",
+      "estado": "concluido",
+      "link": "https://on.fiap.com.br/validar-certificado/"
+    },
+    {
+      "nome": "Gestão de Infraestrutura de TI",
+      "detalhe": "FIAP · 20h · 30/09/2026",
+      "estado": "concluido",
+      "link": "https://on.fiap.com.br/validar-certificado/"
+    },
+    {
+      "nome": "Java Development",
+      "detalhe": "FIAP · 60h · 01/09/2026",
+      "estado": "concluido",
+      "link": "https://on.fiap.com.br/validar-certificado/"
+    },
+    {
+      "nome": "Claude 101",
+      "detalhe": "Anthropic Academy",
+      "estado": "concluido",
+      "link": "https://academy.claude.com/verify/545b32c8b24dccac98f94d1c3d30c67d"
+    },
+    {
+      "nome": "Cisco Networking Academy",
+      "detalhe": "Cisco · objetivo",
+      "estado": "objetivo"
+    },
+    {
+      "nome": "CompTIA Security+",
+      "detalhe": "CompTIA · objetivo",
+      "estado": "objetivo"
+    }
+  ],
+  "projetos": [
+    {
+      "nome": "Sistema de Chamados",
+      "repo": "chamados",
+      "descricao": "API REST em camadas, com autenticação, perfis de acesso e testes",
+      "tecnologias": "Java 21 · Spring Boot · Security · JPA"
+    },
+    {
+      "nome": "Calculadora de Empréstimos",
+      "repo": "calculadora-empr-stimos",
+      "descricao": "App web que calcula a evolução de um empréstimo, com testes",
+      "tecnologias": "Java 21 · Spring Boot · React"
+    },
+    {
+      "nome": "Modelo Financeiro",
+      "repo": "modelo-financeiro",
+      "descricao": "Painel de gestão para pequenas empresas, com Postgres no navegador",
+      "tecnologias": "TypeScript · PGlite"
+    }
+  ]
+}

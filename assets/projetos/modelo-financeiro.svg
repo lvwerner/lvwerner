@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="134" viewBox="0 0 350 134" role="img" aria-label="Modelo Financeiro: Painel de gestão para pequenas empresas, com Postgres no navegador. TypeScript · PGlite">
+<style>
+text{font-family:-apple-system,"Segoe UI",Ubuntu,Helvetica,Arial,sans-serif}
+@keyframes surgir{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.f{animation:fluir 3s linear infinite}@keyframes fluir{to{stroke-dashoffset:-48}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="348" height="132" rx="10" fill="#0D1117" stroke="#2B5C85"/><path class="f" d="M20 14H330" stroke="#5FA3CF" stroke-width="2" stroke-dasharray="36 12"/><text x="20" y="44" fill="#9AD0EC" font-size="17" font-weight="600">Modelo Financeiro</text><text x="20" y="68" fill="#C9D1D9" font-size="14">Painel de gestão para pequenas empresas,</text><text x="20" y="87" fill="#C9D1D9" font-size="14">com Postgres no navegador</text><text x="20" y="118" fill="#8B949E" font-size="13">TypeScript · PGlite</text>
+</svg>
