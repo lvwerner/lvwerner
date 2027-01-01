@@ -14,12 +14,12 @@ text{font:16px ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace}
 <text class="l" style="animation-delay:0.3s" x="28" y="78"><tspan fill="#5FA3CF">$</tspan> <tspan fill="#8B949E">whoami</tspan></text>
 <text class="l" style="animation-delay:0.8s" x="28" y="103" fill="#E6EDF3">Vinicius Werner</text>
 <text class="l" style="animation-delay:1.3s" x="28" y="138"><tspan fill="#5FA3CF">$</tspan> <tspan fill="#8B949E">cat cargo.txt</tspan></text>
-<text class="l" style="animation-delay:1.8s" x="28" y="163" fill="#E6EDF3">Java Developer @ Neomind · há 1 ano e 2 meses</text>
+<text class="l" style="animation-delay:1.8s" x="28" y="163" fill="#E6EDF3">Java Developer @ Neomind · há 1 ano e 3 meses</text>
 <text class="l" style="animation-delay:2.3s" x="28" y="198"><tspan fill="#5FA3CF">$</tspan> <tspan fill="#8B949E">cat foco.txt</tspan></text>
 <text class="l" style="animation-delay:2.8s" x="28" y="223" fill="#E6EDF3">DevOps · Infraestrutura em nuvem · Cyber Security</text>
 <text class="l" style="animation-delay:3.3s" x="28" y="258"><tspan fill="#5FA3CF">$</tspan> <tspan fill="#8B949E">cat formacao.txt</tspan></text>
 <text class="l" style="animation-delay:3.8s" x="28" y="283" fill="#E6EDF3">Engenharia de Software — UNIVILLE (2024 – 2028)</text>
 <text class="l" style="animation-delay:4.3s" x="28" y="318"><tspan fill="#5FA3CF">$</tspan> <tspan fill="#8B949E">git log -1</tspan></text>
-<text class="l" style="animation-delay:4.8s" x="28" y="343" fill="#E6EDF3">controle-financeiro · 07/12/2026</text>
+<text class="l" style="animation-delay:4.8s" x="28" y="343" fill="#E6EDF3">mvp_df · 31/12/2026</text>
 <text x="28" y="370" fill="#5FA3CF">$ <tspan class="c" fill="#9AD0EC">▋</tspan></text>
 </svg>

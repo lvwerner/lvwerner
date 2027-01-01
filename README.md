@@ -35,11 +35,11 @@ Curso Engenharia de Software na UNIVILLE e estou direcionando minha carreira par
 
 <!-- recentes:inicio -->
 
+- [**mvp_df**](https://github.com/lvwerner/mvp_df) · JavaScript · 31/12/2026
 - [**controle-financeiro**](https://github.com/lvwerner/controle-financeiro) · TypeScript · 07/12/2026
 - [**chamados**](https://github.com/lvwerner/chamados) · Java · 26/11/2026
 - [**modelo-financeiro**](https://github.com/lvwerner/modelo-financeiro) · TypeScript · 25/11/2026
 - [**calculadora-empr-stimos**](https://github.com/lvwerner/calculadora-empr-stimos) · Java · 16/11/2026
-- [**contato-vwerner**](https://github.com/lvwerner/contato-vwerner) · CSS · 17/10/2026
 
 <!-- recentes:fim -->
 
